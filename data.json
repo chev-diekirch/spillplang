@@ -1,6 +1,9 @@
 {
- "stand": "2026-12-05T14:22",
- "fehler": [],
+ "stand": "2026-12-05T23:59",
+ "fehler": [
+  "u15g: unbekanntes Datum 'FORFAIT' in Zeile 8",
+  "u13g: unbekanntes Datum 'FORFAIT' in Zeile 7"
+ ],
  "letzter_erfolg": "2026-12-05T14:22",
  "spiele": [
   [
@@ -1534,5 +1537,22 @@
    ]
   }
  },
- "diagnose": []
+ "diagnose": [
+  {
+   "team": "u15g",
+   "http": 200,
+   "zeichen": 121277,
+   "adresse": "https://chev.lu/match/u15-garcons/",
+   "titel": "U15 Garçons - CHEV Handball Diekirch",
+   "anfang": "U15 Garçons - CHEV Handball Diekirch Home Fan-Shop ASPORT – CHEV Collection RE-FILL – CHEV Bottles Le club Comité Palmarès Hall sportif News Handballzeitung Archiv Training Équipes Hommes 1 Dames 1 Ho"
+  },
+  {
+   "team": "u13g",
+   "http": 200,
+   "zeichen": 121174,
+   "adresse": "https://chev.lu/match/u13-garcons/",
+   "titel": "U13 Garçons - CHEV Handball Diekirch",
+   "anfang": "U13 Garçons - CHEV Handball Diekirch Home Fan-Shop ASPORT – CHEV Collection RE-FILL – CHEV Bottles Le club Comité Palmarès Hall sportif News Handballzeitung Archiv Training Équipes Hommes 1 Dames 1 Ho"
+  }
+ ]
 }
