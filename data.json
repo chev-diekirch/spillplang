@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T14:48",
+ "stand": "2026-12-07T00:04",
  "fehler": [
   "u15g: unbekanntes Datum 'FORFAIT' in Zeile 8",
   "u13g: unbekanntes Datum 'FORFAIT' in Zeile 7"
@@ -720,14 +720,6 @@
   ],
   [
    "u13m",
-   "29501208",
-   "",
-   "",
-   "CHEV",
-   "Berchem 2"
-  ],
-  [
-   "u13m",
    "29501210",
    "14.11.26",
    "13:00",
@@ -765,6 +757,14 @@
    "14:00",
    "Berchem 2",
    "CHEV"
+  ],
+  [
+   "u13m",
+   "29501208",
+   "17.12.26",
+   "18:00",
+   "CHEV",
+   "Berchem 2"
   ],
   [
    "u13m",
@@ -1076,10 +1076,10 @@
    ]
   },
   "u13m|29501208": {
-   "am": "2026-10-16T22:39",
+   "am": "2026-12-06T23:47",
    "vorher": [
-    "25.10.26",
-    "14:00",
+    "",
+    "",
     "CHEV",
     "Berchem 2"
    ]
@@ -1541,7 +1541,7 @@
   {
    "team": "u15g",
    "http": 200,
-   "zeichen": 121277,
+   "zeichen": 121432,
    "adresse": "https://chev.lu/match/u15-garcons/",
    "titel": "U15 Garçons - CHEV Handball Diekirch",
    "anfang": "U15 Garçons - CHEV Handball Diekirch Home Fan-Shop ASPORT – CHEV Collection RE-FILL – CHEV Bottles Le club Comité Palmarès Hall sportif News Handballzeitung Archiv Training Équipes Hommes 1 Dames 1 Ho"
@@ -1549,7 +1549,7 @@
   {
    "team": "u13g",
    "http": 200,
-   "zeichen": 121174,
+   "zeichen": 121329,
    "adresse": "https://chev.lu/match/u13-garcons/",
    "titel": "U13 Garçons - CHEV Handball Diekirch",
    "anfang": "U13 Garçons - CHEV Handball Diekirch Home Fan-Shop ASPORT – CHEV Collection RE-FILL – CHEV Bottles Le club Comité Palmarès Hall sportif News Handballzeitung Archiv Training Équipes Hommes 1 Dames 1 Ho"
