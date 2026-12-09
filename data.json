@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T23:14",
+ "stand": "2026-12-09T19:13",
  "fehler": [
   "u15g: unbekanntes Datum 'FORFAIT' in Zeile 8",
   "u13g: unbekanntes Datum 'FORFAIT' in Zeile 7"
@@ -1575,7 +1575,7 @@
   {
    "team": "u15g",
    "http": 200,
-   "zeichen": 121432,
+   "zeichen": 122638,
    "adresse": "https://chev.lu/match/u15-garcons/",
    "titel": "U15 Garçons - CHEV Handball Diekirch",
    "anfang": "U15 Garçons - CHEV Handball Diekirch Home Fan-Shop ASPORT – CHEV Collection RE-FILL – CHEV Bottles Le club Comité Palmarès Hall sportif News Handballzeitung Archiv Training Équipes Hommes 1 Dames 1 Ho"
@@ -1583,7 +1583,7 @@
   {
    "team": "u13g",
    "http": 200,
-   "zeichen": 124152,
+   "zeichen": 125358,
    "adresse": "https://chev.lu/match/u13-garcons/",
    "titel": "U13 Garçons - CHEV Handball Diekirch",
    "anfang": "U13 Garçons - CHEV Handball Diekirch Home Fan-Shop ASPORT – CHEV Collection RE-FILL – CHEV Bottles Le club Comité Palmarès Hall sportif News Handballzeitung Archiv Training Équipes Hommes 1 Dames 1 Ho"
