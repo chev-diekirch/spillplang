@@ -1,10 +1,7 @@
 {
- "stand": "2026-12-10T10:08",
- "fehler": [
-  "u15g: unbekanntes Datum 'FORFAIT' in Zeile 8",
-  "u13g: unbekanntes Datum 'FORFAIT' in Zeile 7"
- ],
- "letzter_erfolg": "2026-12-05T14:22",
+ "stand": "2026-12-10T14:41",
+ "fehler": [],
+ "letzter_erfolg": "2026-12-10T14:41",
  "spiele": [
   [
    "h1",
@@ -592,14 +589,6 @@
   ],
   [
    "u15g",
-   "29151033",
-   "06.12.26",
-   "16:00",
-   "Redange",
-   "CHEV"
-  ],
-  [
-   "u15g",
    "29151040",
    "13.12.26",
    "17:00",
@@ -664,14 +653,6 @@
   ],
   [
    "u13g",
-   "29501119",
-   "06.12.26",
-   "14:30",
-   "Leideleng",
-   "CHEV"
-  ],
-  [
-   "u13g",
    "29501122",
    "12.12.26",
    "16:00",
@@ -693,6 +674,14 @@
    "12:30",
    "CHEV",
    "Mersch75 2"
+  ],
+  [
+   "u13g",
+   "Coupe 1/8",
+   "23-24.01.27",
+   "",
+   "CHEV",
+   "Leideleng"
   ],
   [
    "u13m",
@@ -1084,15 +1073,6 @@
     "Rumelange"
    ]
   },
-  "u15g|29151033": {
-   "am": "2026-11-12T23:15",
-   "vorher": [
-    "04-06.12.26",
-    "",
-    "CHEV",
-    "Redange"
-   ]
-  },
   "u13g|29501107": {
    "am": "2026-11-24T03:54",
    "vorher": [
@@ -1101,6 +1081,10 @@
     "CHEV",
     "Berchem 1"
    ]
+  },
+  "u13g|Coupe 1/8": {
+   "am": "2026-12-10T14:41",
+   "neu": true
   },
   "u13m|29501208": {
    "am": "2026-12-06T23:47",
@@ -1238,7 +1222,6 @@
   "u15g|29151018": "35:8",
   "u15g|29151021": "40:23",
   "u15g|29151028": "20:55",
-  "u15g|29151033": "0:20",
   "u15g|Coupe 1/8": "45:32",
   "u13g|29501100": "18:32",
   "u13g|29501104": "20:0",
@@ -1571,22 +1554,5 @@
    ]
   }
  },
- "diagnose": [
-  {
-   "team": "u15g",
-   "http": 200,
-   "zeichen": 122638,
-   "adresse": "https://chev.lu/match/u15-garcons/",
-   "titel": "U15 Garçons - CHEV Handball Diekirch",
-   "anfang": "U15 Garçons - CHEV Handball Diekirch Home Fan-Shop ASPORT – CHEV Collection RE-FILL – CHEV Bottles Le club Comité Palmarès Hall sportif News Handballzeitung Archiv Training Équipes Hommes 1 Dames 1 Ho"
-  },
-  {
-   "team": "u13g",
-   "http": 200,
-   "zeichen": 125358,
-   "adresse": "https://chev.lu/match/u13-garcons/",
-   "titel": "U13 Garçons - CHEV Handball Diekirch",
-   "anfang": "U13 Garçons - CHEV Handball Diekirch Home Fan-Shop ASPORT – CHEV Collection RE-FILL – CHEV Bottles Le club Comité Palmarès Hall sportif News Handballzeitung Archiv Training Équipes Hommes 1 Dames 1 Ho"
-  }
- ]
+ "diagnose": []
 }
