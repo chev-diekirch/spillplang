@@ -134,7 +134,7 @@ def team_auswerten(team, html):
             print(f"   {team} Spalten: {idx['kopf']} | erste Zeile: {z}")
         heim, gast = feld("heim"), feld("gast")
         # Zurückgezogene Spiele ("retiré"/"retirée"): finden nicht statt -> weglassen
-        if "retiré" in " ".join(z).lower():
+        if any(w in " ".join(z).lower() for w in ("retiré", "forfait")):
             print(f"   {team}: Zeile {nummer} zurückgezogen, übersprungen: {z}")
             continue
                
